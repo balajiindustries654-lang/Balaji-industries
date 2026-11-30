@@ -17,6 +17,14 @@
   <base href="/Balaji-industries/pro/">
 
   <meta charset="UTF-8">
+  <!-- phone browser: always the phone layout - forget an old "PC" choice saved by this browser (the app also decides this itself from build 229) -->
+  <script>
+    try {
+      if ((navigator.maxTouchPoints || 0) > 1 && Math.min(screen.width, screen.height) <= 500) {
+        localStorage.removeItem('flutter.ui_view');
+      }
+    } catch (e) {}
+  </script>
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="A new Flutter project.">
 
