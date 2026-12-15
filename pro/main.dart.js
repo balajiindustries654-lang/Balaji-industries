@@ -15367,12 +15367,12 @@ m=t.z
 j=$.B().a
 i=A
 h=a
-g="Web \xb7 Balaji Pro 1.31.6+246"
+g="Web \xb7 Balaji Pro 1.31.7+247"
 f=A
 s=7
 return A.i(A.Gr(),$async$a8U)
 case 7:s=6
-return A.i(j.FB("bsec_log",i.ah(["p_kind","login_fail","p_mobile",h,"p_device",g,"p_detail",f.ah(["app","1.31.6+246","dev",c],n,m)],n,m)),$async$a8U)
+return A.i(j.FB("bsec_log",i.ah(["p_kind","login_fail","p_mobile",h,"p_device",g,"p_detail",f.ah(["app","1.31.7+247","dev",c],n,m)],n,m)),$async$a8U)
 case 6:q=1
 s=5
 break
@@ -15397,12 +15397,12 @@ m=t.z
 j=$.B().a
 i=A
 h=a
-g="Web \xb7 Balaji Pro 1.31.6+246"
+g="Web \xb7 Balaji Pro 1.31.7+247"
 f=A
 s=7
 return A.i(A.Gr(),$async$RA)
 case 7:s=6
-return A.i(j.lS("bsec_log",i.ah(["p_kind","login_ok","p_mobile",h,"p_device",g,"p_detail",f.ah(["app","1.31.6+246","dev",c],n,m)],n,m)),$async$RA)
+return A.i(j.lS("bsec_log",i.ah(["p_kind","login_ok","p_mobile",h,"p_device",g,"p_detail",f.ah(["app","1.31.7+247","dev",c],n,m)],n,m)),$async$RA)
 case 6:q=1
 s=5
 break
@@ -15432,12 +15432,12 @@ i=n.a
 h=A
 g=a
 f=n.Q
-e="Web \xb7 Balaji Pro 1.31.6+246"
+e="Web \xb7 Balaji Pro 1.31.7+247"
 d=A
 s=7
 return A.i(A.Gr(),$async$a8R)
 case 7:s=6
-return A.i(i.lS("bsec_log",h.ah(["p_kind",g,"p_mobile",f,"p_device",e,"p_detail",d.ah(["app","1.31.6+246","dev",c],m,l)],m,l)),$async$a8R)
+return A.i(i.lS("bsec_log",h.ah(["p_kind",g,"p_mobile",f,"p_device",e,"p_detail",d.ah(["app","1.31.7+247","dev",c],m,l)],m,l)),$async$a8R)
 case 6:q=1
 s=5
 break
@@ -15460,7 +15460,7 @@ if(k!=null&&B.j.aa(new A.T(Date.now(),0,!1).bp(k).a,1e6)<110){s=1
 break}$.c2I=new A.T(Date.now(),0,!1)
 p=4
 s=7
-return A.i($.B().a.lS("bsec_ping",A.ah(["p_device","Web \xb7 Balaji Pro 1.31.6+246","p_app","1.31.6+246"],t.N,t.z)),$async$RD)
+return A.i($.B().a.lS("bsec_ping",A.ah(["p_device","Web \xb7 Balaji Pro 1.31.7+247","p_app","1.31.7+247"],t.N,t.z)),$async$RD)
 case 7:p=2
 s=6
 break
@@ -30200,7 +30200,7 @@ bIy:function bIy(a){this.a=a},
 bIz:function bIz(a,b,c){this.a=a
 this.b=b
 this.c=c},
-JE(){var s=A.dc(B.c.ga5("1.31.6+246".split("+")),null)
+JE(){var s=A.dc(B.c.ga5("1.31.7+247".split("+")),null)
 return s==null?0:s},
 bQl(){return B.b.k($.a?$.vm().c:$.vm().d)},
 Tz:function Tz(a){var _=this
@@ -85448,7 +85448,7 @@ e=e<10?"0"+d:d
 f=A.bh(f)
 d=""+f
 f=f<10?"0"+d:d
-f=e+":"+f}f=A.b(["Balaji Pro 1.31.6+246 diagnostics "+(""+A.z(b3)+" "+b4+" "+A.q(b3))+" "+(r+":"+s),"user: "+p,"uid: "+m,"chits "+l+" \xb7 kanta "+k+" \xb7 maal "+j+" \xb7 trips "+i+" \xb7 findings "+h,"horizon "+g+" days \xb7 loaded "+f,"offline "+a8.y+" \xb7 waiting "+a8.y1.length],t.s)
+f=e+":"+f}f=A.b(["Balaji Pro 1.31.7+247 diagnostics "+(""+A.z(b3)+" "+b4+" "+A.q(b3))+" "+(r+":"+s),"user: "+p,"uid: "+m,"chits "+l+" \xb7 kanta "+k+" \xb7 maal "+j+" \xb7 trips "+i+" \xb7 findings "+h,"horizon "+g+" days \xb7 loaded "+f,"offline "+a8.y+" \xb7 waiting "+a8.y1.length],t.s)
 b3=b1!=null
 if(b3){b4=J.al(b1)
 f.push("server "+A.h(b4.h(b1,"restOk"))+" "+A.h(b4.h(b1,"restMs"))+"ms \xb7 scan "+A.h(b4.h(b1,a7))+" "+A.h(b4.h(b1,"scanMs"))+"ms")}if($.zh.length!==0)f.push("errors:\n"+B.c.W($.zh,"\n"))
@@ -101298,7 +101298,7 @@ s=A.aL(8)
 if($.e)l=B.F
 else l=$.p?B.B:B.D
 l=A.bv(!1,s,!0,new A.J(B.dq,A.c("Privacy policy",m,m,m,m,A.k(12,l,m,m,m,!1,B.u),m,m,m),m),m,!0,m,m,m,m,m,m,m,m,m,m,new A.bkg(),m,m,m,m,m,m)
-p.push(A.L(A.b([l,A.c("\xb7  v1.31.6+246",m,m,m,m,A.k(12,$.e?B.a9:B.a8,m,m,m,!1,B.k),m,m,m)],o),B.h,B.ce,B.f,0,m,m))
+p.push(A.L(A.b([l,A.c("\xb7  v1.31.7+247",m,m,m,m,A.k(12,$.e?B.a9:B.a8,m,m,m,!1,B.k),m,m,m)],o),B.h,B.ce,B.f,0,m,m))
 return A.K(p,B.v,B.d,B.f)},
 A(a){var s="Balaji Pro",r=null,q="Balaji Industries"
 return new A.Kq(A.K(A.b([new A.yQ(s,"Groundnut & Castor Mill",44,r),B.tL,A.c("Welcome to",r,r,r,r,A.k(15,A.aM(210,B.p.C()>>>16&255,B.p.C()>>>8&255,B.p.C()&255),r,r,r,!1,B.N),r,r,r),B.aN,A.c(q,r,r,r,r,A.k(30,B.p,r,1.1,-0.6,!1,B.i),r,r,r),B.L,A.c("Your chits, weighbridge and booking in one app",r,r,r,r,A.k(14,A.aM(220,B.p.C()>>>16&255,B.p.C()>>>8&255,B.p.C()&255),r,1.4,r,!1,B.k),r,r,r),B.ap,B.apE],t.p),B.A,B.d,B.Y),new A.yQ(s,q,38,r),this.aOE(),r)}}
@@ -110620,7 +110620,7 @@ if($.e)r=$.p?B.Q:B.S
 else r=$.p?B.T:B.U
 r=A.a7(a2,a2,B.n,r,a2,a2,a2,34,a2,a2,a2,a2,1)
 o=$.a?"\u0a86\u0ab5\u0ac3\u0aa4\u0acd\u0aa4\u0abf":"Version"
-o=a1.U7(o,A.c("1.31.6+246",1,a2,a2,a2,A.k(14.5,a2,a2,a2,a2,!1,B.i),a2,a2,a2))
+o=a1.U7(o,A.c("1.31.7+247",1,a2,a2,a2,A.k(14.5,a2,a2,a2,a2,!1,B.i),a2,a2,a2))
 if($.e)l=$.p?B.Q:B.S
 else l=$.p?B.T:B.U
 l=A.a7(a2,a2,B.n,l,a2,a2,a2,34,a2,a2,a2,a2,1)
@@ -112113,7 +112113,7 @@ if(r)r=B.F
 else r=$.p?B.B:B.D
 q=A.a7(B.am,A.bj(B.ZB,r,b,21),B.n,b,b,new A.at(q,b,b,b,b,b,B.aW),b,42,b,b,b,b,42)
 r=$.a?"\u0a86 \u0aa1\u0abf\u0ab5\u0abe\u0a87\u0ab8":"This device"
-r=A.c(r+" \xb7 Web \xb7 Balaji Pro 1.31.6+246",b,b,b,b,A.k(14.5,b,b,b,b,!1,B.i),b,b,b)
+r=A.c(r+" \xb7 Web \xb7 Balaji Pro 1.31.7+247",b,b,b,b,A.k(14.5,b,b,b,b,!1,B.i),b,b,b)
 a=A.c6_(a.at,A.c65())
 a=A.c(a,b,b,b,b,A.k(12.5,$.e?B.m:B.l,b,b,b,!1,B.k),b,b,b)
 p=$.a?"\u0aa4\u0aae\u0abe\u0ab0\u0ac1\u0a82 \u0ab2\u0ac9\u0a97\u0abf\u0aa8 \u0a95\u0acb\u0a88 \u0aa8\u0ab5\u0abe \u0aab\u0acb\u0aa8 / PC \u0aaa\u0ab0 \u0aa5\u0abe\u0aaf \u0aa4\u0acb \u0aae\u0abe\u0ab2\u0abf\u0a95\u0aa8\u0ac7 \u0a9a\u0ac7\u0aa4\u0ab5\u0aa3\u0ac0 \u0a9c\u0abe\u0aaf \u0a9b\u0ac7.":"When you log in on a new phone / PC the owner gets a warning."
@@ -113611,7 +113611,7 @@ o=g1.ch.length
 n=g1.CW.length
 g1=g1.fx.length
 q=q?"\u0a86\u0ab5\u0ac3\u0aa4\u0acd\u0aa4\u0abf":"Version"
-g4=A.b([g3,new A.c7(B.a3x,g5,new A.bj3(a8),!0,b1,b1),B.w,new A.a0(g6,r,!1,b1,b1),new A.a0(p,""+o+" / "+n+" / "+g1,!1,b1,b1),new A.a0(q,"v1.31.6+246",!1,b1,b1)],g4)
+g4=A.b([g3,new A.c7(B.a3x,g5,new A.bj3(a8),!0,b1,b1),B.w,new A.a0(g6,r,!1,b1,b1),new A.a0(p,""+o+" / "+n+" / "+g1,!1,b1,b1),new A.a0(q,"v1.31.7+247",!1,b1,b1)],g4)
 g1=$.vm()
 g3=g1.b
 if(g3>0){g5=$.a?"\u0aa8\u0ab5\u0abe\u0aae\u0abe\u0a82 \u0aa8\u0ab5\u0ac0 build":"Latest build"
@@ -128905,7 +128905,7 @@ if(r.length===0)r=k.c
 s=r+" \xb7 "+A.cxG(k.d)}q=new A.T(Date.now(),0,!1)
 p=A.k(12.5,B.OG,l,l,l,!1,B.N)
 r=$.e?B.lm:B.lh
-o=A.b([A.c("Balaji Pro",l,l,l,l,A.k(14,B.p,l,l,0.2,!1,B.i),l,l,l),B.aM,A.c("v1.31.6+246",l,l,l,l,A.k(11.5,B.PY,l,l,l,!1,B.N),l,l,l),B.ab,A.c("|",l,l,l,l,p,l,l,l),B.ab,A.c("Balaji Industries",l,l,l,l,A.k(13,B.dc,l,l,l,!1,B.u),l,l,l),B.cz],t.p)
+o=A.b([A.c("Balaji Pro",l,l,l,l,A.k(14,B.p,l,l,0.2,!1,B.i),l,l,l),B.aM,A.c("v1.31.7+247",l,l,l,l,A.k(11.5,B.PY,l,l,l,!1,B.N),l,l,l),B.ab,A.c("|",l,l,l,l,p,l,l,l),B.ab,A.c("Balaji Industries",l,l,l,l,A.k(13,B.dc,l,l,l,!1,B.u),l,l,l),B.cz],t.p)
 if(s.length!==0)o.push(new A.dp(1,B.aZ,A.bv(!1,l,!0,A.c(s,1,B.q,l,l,p,l,l,l),l,!0,l,l,l,l,l,l,l,l,l,l,new A.bKk(a),l,l,l,l,l,l),l))
 o.push(B.f9)
 n=$.a
